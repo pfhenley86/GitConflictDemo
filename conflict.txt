@@ -1,3 +1,3 @@
 Hello class!
 Let's learn about Git conflict Resolution
-Line three from the main branch
+Line three from the test branch
