@@ -1,0 +1,2 @@
+Hello class!
+Let's learn about Git conflict Resolution
